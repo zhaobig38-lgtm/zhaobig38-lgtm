@@ -10,6 +10,7 @@
 - **真机策略推理录像页**：<https://zhaobig38-lgtm.github.io/embodied-demos/>
 - **[pi05-piper-rtc-deploy](https://github.com/zhaobig38-lgtm/pi05-piper-rtc-deploy)**：Piper 双臂（14-DoF）叠衣任务的 $\pi_{0.5}$ 远程推理与 105Hz 控制代码。修复 `LeRobot v0.5.0` 中 `RTCProcessor` 的动作专家 VJP 梯度顺序与填充维掩码问题，结合异步预取、动态双轨迹余弦融合与 105Hz 保单调三次 Hermite 样条插值消除跨 Chunk 顿挫（连续运行 180s / 18,907 帧 CAN 指令 0 报错）。
 - **[embodied-demos](https://github.com/zhaobig38-lgtm/embodied-demos)**：Piper 双臂 $\pi_{0.5}$ 叠衣与校级大创 SO101 机械臂（树莓派 5 + LeRobot ACT 50,000 步）纯视觉“取块—放块”自主推理实验记录。
+- **在读预研方向**：精读跟进动作条件世界模型无参考奖励建模（`ACWM-RM` 动作/视频互补失配偏好对与 `Flow-GRPO` 后训练），为双臂多视角世界模型研发做储备。
 
 ---
 
